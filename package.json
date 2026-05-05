@@ -1,0 +1,6 @@
+{
+  "name": "agent-lune-analizador-de-texto-con-conteo-morve2am",
+  "version": "1.0.0",
+  "description": "Proyecto de Lune [Gen19]: analizador de texto con conteo de palabras y estadisticas",
+  "main": "index.js"
+}
